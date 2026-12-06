@@ -1,0 +1,9 @@
+.about-strip { background:var(--bg-secondary); border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:4rem 1.5rem; position:relative; z-index:1; }
+.about-strip-inner { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:3.5rem; align-items:center; }
+.about-text p { color:var(--text-secondary); line-height:1.9; font-size:.95rem; margin-bottom:1rem; }
+.about-highlights { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.highlight-card { background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); padding:1.15rem; display:flex; flex-direction:column; gap:.5rem; backdrop-filter:blur(10px); transition:var(--transition); }
+.highlight-card:hover { border-color:var(--border-glow); box-shadow:var(--shadow-glow); transform:translateY(-2px); }
+.highlight-icon { width:34px; height:34px; border-radius:9px; background:rgba(99,179,255,.1); display:flex; align-items:center; justify-content:center; color:var(--accent-blue); }
+.highlight-title { font-weight:700; font-size:.88rem; color:var(--text-primary); }
+.highlight-sub { font-size:.78rem; color:var(--text-muted); }

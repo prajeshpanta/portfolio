@@ -1,0 +1,53 @@
+:root {
+  --bg-primary: #050508;
+  --bg-secondary: #0a0a12;
+  --bg-card: rgba(15,15,25,0.7);
+  --border: rgba(255,255,255,0.06);
+  --border-glow: rgba(99,179,255,0.3);
+  --text-primary: #f0f2ff;
+  --heading-text: #ffffff;
+  --text-secondary: #8892b0;
+  --text-muted: #4a5568;
+  --accent-blue: #63b3ff;
+  --accent-cyan: #00e5ff;
+  --accent-purple: #c084fc;
+  --accent-pink: #f472b6;
+  --gradient-main: linear-gradient(135deg,#63b3ff 0%,#c084fc 50%,#f472b6 100%);
+  --gradient-blue: linear-gradient(135deg,#1a6aff 0%,#63b3ff 100%);
+  --nav-bg: rgba(5,5,8,0.9);
+  --shadow-card: 0 8px 32px rgba(0,0,0,0.5);
+  --shadow-glow: 0 0 40px rgba(99,179,255,0.15);
+  --transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+  --radius: 16px;
+  --radius-sm: 8px;
+  --nav-h: 64px;
+}
+[data-theme="light"] {
+  --bg-primary: #f5f7ff;
+  --bg-secondary: #eef0fb;
+  --bg-card: rgba(255,255,255,0.85);
+  --border: rgba(0,0,0,0.08);
+  --border-glow: rgba(26,106,255,0.3);
+  --text-primary: #0a0a18;
+  --heading-text: #0a0a18;
+  --text-secondary: #4a5568;
+  --text-muted: #9aa3b3;
+  --accent-blue: #1a6aff;
+  --accent-cyan: #0095cc;
+  --accent-purple: #8b5cf6;
+  --accent-pink: #ec4899;
+  --gradient-main: linear-gradient(135deg,#1a6aff 0%,#8b5cf6 50%,#ec4899 100%);
+  --gradient-blue: linear-gradient(135deg,#1a6aff 0%,#0095cc 100%);
+  --nav-bg: rgba(245,247,255,0.95);
+  --shadow-card: 0 8px 32px rgba(0,0,0,0.1);
+  --shadow-glow: 0 0 40px rgba(26,106,255,0.1);
+}
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; scrollbar-width:thin; scrollbar-color:var(--accent-blue) var(--bg-secondary); -webkit-text-size-adjust:100%; }
+::-webkit-scrollbar { width:4px; }
+::-webkit-scrollbar-track { background:var(--bg-secondary); }
+::-webkit-scrollbar-thumb { background:var(--accent-blue); border-radius:2px; }
+body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg-primary); color:var(--text-primary); overflow-x:hidden; line-height:1.6; -webkit-font-smoothing:antialiased; }
+img { max-width:100%; display:block; }
+a { text-decoration:none; color:inherit; }
+button { font-family:inherit; border:none; background:none; cursor:pointer; }

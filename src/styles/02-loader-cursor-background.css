@@ -1,0 +1,27 @@
+#loader { position:fixed; inset:0; background:var(--bg-primary); z-index:9999; display:flex; align-items:center; justify-content:center; transition:opacity .6s,visibility .6s; }
+#loader.hide { opacity:0; visibility:hidden; pointer-events:none; }
+.loader-inner { display:flex; flex-direction:column; align-items:center; gap:24px; }
+.loader-logo { font-family:'JetBrains Mono',monospace; font-size:1.1rem; background:var(--gradient-main); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; letter-spacing:.3em; text-transform:uppercase; }
+.loader-bar { width:180px; height:2px; background:var(--border); border-radius:2px; overflow:hidden; }
+.loader-bar-fill { height:100%; background:var(--gradient-main); border-radius:2px; animation:loaderFill 1.2s cubic-bezier(.4,0,.2,1) forwards; }
+@keyframes loaderFill { from{width:0} to{width:100%} }
+@media (pointer:fine) {
+  body { cursor:none; }
+  button,a { cursor:none; }
+}
+.cursor-dot { position:fixed; width:8px; height:8px; background:var(--accent-blue); border-radius:50%; pointer-events:none; z-index:9998; transform:translate(-50%,-50%); transition:width .2s,height .2s,background .2s; display:none; }
+.cursor-ring { position:fixed; width:36px; height:36px; border:1.5px solid rgba(99,179,255,.5); border-radius:50%; pointer-events:none; z-index:9997; transform:translate(-50%,-50%); transition:width .3s,height .3s,border-color .3s; display:none; }
+.cursor-spotlight { position:fixed; width:400px; height:400px; background:radial-gradient(circle,rgba(99,179,255,.04) 0%,transparent 70%); border-radius:50%; pointer-events:none; z-index:0; transform:translate(-50%,-50%); display:none; }
+@media (pointer:fine) {
+  .cursor-dot,.cursor-ring,.cursor-spotlight { display:block; }
+}
+#scroll-progress { position:fixed; top:0; left:0; height:3px; background:var(--gradient-main); z-index:10000; width:0%; box-shadow:0 0 8px var(--accent-blue); transition:width .1s linear; }
+.bg-canvas { position:fixed; inset:0; z-index:0; overflow:hidden; pointer-events:none; }
+.bg-grid { position:absolute; inset:0; background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px); background-size:60px 60px; mask-image:radial-gradient(ellipse 80% 80% at 50% 0%,black 40%,transparent 100%); opacity:.5; }
+.bg-orb { position:absolute; border-radius:50%; filter:blur(80px); animation:orbFloat 20s ease-in-out infinite; }
+.bg-orb-1 { width:500px; height:500px; background:radial-gradient(circle,rgba(99,179,255,.08) 0%,transparent 70%); top:-200px; left:-200px; }
+.bg-orb-2 { width:400px; height:400px; background:radial-gradient(circle,rgba(192,132,252,.08) 0%,transparent 70%); top:30%; right:-150px; animation-delay:-7s; }
+.bg-orb-3 { width:300px; height:300px; background:radial-gradient(circle,rgba(0,229,255,.06) 0%,transparent 70%); bottom:10%; left:20%; animation-delay:-14s; }
+@keyframes orbFloat { 0%,100%{transform:translate(0,0) scale(1)} 33%{transform:translate(20px,-40px) scale(1.04)} 66%{transform:translate(-15px,25px) scale(.96)} }
+.particle { position:absolute; width:2px; height:2px; background:var(--accent-blue); border-radius:50%; animation:particleFloat linear infinite; opacity:0; }
+@keyframes particleFloat { 0%{transform:translateY(100vh);opacity:0} 10%{opacity:.6} 90%{opacity:.3} 100%{transform:translateY(-100px) translateX(80px);opacity:0} }

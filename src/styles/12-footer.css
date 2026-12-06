@@ -1,0 +1,10 @@
+footer { background:var(--bg-secondary); border-top:1px solid var(--border); padding:2.5rem 1.5rem; position:relative; z-index:1; }
+.footer-inner { max-width:1200px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:1.25rem; text-align:center; }
+.footer-logo { font-family:'JetBrains Mono',monospace; font-size:.95rem; font-weight:700; background:var(--gradient-main); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+.footer-links { display:flex; gap:1.5rem; list-style:none; flex-wrap:wrap; justify-content:center; }
+.footer-links a { font-size:.82rem; color:var(--text-muted); transition:var(--transition); }
+.footer-links a:hover { color:var(--accent-blue); }
+.footer-copy { font-size:.75rem; color:var(--text-muted); font-family:'JetBrains Mono',monospace; }
+#back-to-top { position:fixed; bottom:1.5rem; right:1.5rem; width:44px; height:44px; background:var(--gradient-main); border-radius:12px; display:flex; align-items:center; justify-content:center; color:white; box-shadow:0 6px 20px rgba(99,179,255,.3); z-index:100; opacity:0; visibility:hidden; transform:translateY(10px); transition:var(--transition); }
+#back-to-top.visible { opacity:1; visibility:visible; transform:translateY(0); }
+#back-to-top:hover { transform:translateY(-3px); }
