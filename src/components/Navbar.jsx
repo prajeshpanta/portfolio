@@ -1,6 +1,6 @@
 import { Icon } from './Icons.jsx';
 import { navLinks } from '../data/portfolio.js';
-import { cvUrl, cvDownloadName } from '../data/assets.js';
+import { cvUrl } from '../data/assets.js';
 
 export default function Navbar({ active, isDark, menuOpen, onToggleTheme, onOpenMenu }) {
   return (
@@ -20,8 +20,8 @@ export default function Navbar({ active, isDark, menuOpen, onToggleTheme, onOpen
           <button className="theme-btn" aria-label="Toggle theme" onClick={onToggleTheme}>
             <Icon name={isDark ? 'sun' : 'moon'} size={17} />
           </button>
-          <a href={cvUrl} download={cvDownloadName} className="nav-resume">
-            <Icon name="download" size={15} /> Resume
+          <a href={cvUrl} target="_blank" rel="noopener" className="nav-resume">
+            <Icon name="file-text" size={15} /> Resume
           </a>
           <a href="#contact" className="nav-cta">Hire Me</a>
           <button className="hamburger" aria-label="Open menu" aria-expanded={menuOpen} onClick={onOpenMenu}>

@@ -2,7 +2,7 @@ import { Fragment } from 'react';
 import Reveal from './Reveal.jsx';
 import { Icon } from './Icons.jsx';
 import { experience } from '../data/portfolio.js';
-import { certificateUrl, certificateDownloadName } from '../data/assets.js';
+import { certificateUrl } from '../data/assets.js';
 
 export default function Experience() {
   return (
@@ -45,7 +45,7 @@ export default function Experience() {
               ))}
             </ul>
             {job.certLabel && (
-              <a href={certificateUrl} download={certificateDownloadName} className="exp-cert-link" target="_blank" rel="noopener">
+              <a href={certificateUrl} className="exp-cert-link" target="_blank" rel="noopener">
                 <Icon name="award" size={15} /> {job.certLabel}
               </a>
             )}

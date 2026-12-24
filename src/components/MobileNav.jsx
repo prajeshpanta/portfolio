@@ -1,6 +1,6 @@
 import { Icon } from './Icons.jsx';
 import { navLinks } from '../data/portfolio.js';
-import { cvUrl, cvDownloadName } from '../data/assets.js';
+import { cvUrl } from '../data/assets.js';
 
 const hireMeStyle = {
   fontSize: '1.1rem',
@@ -27,8 +27,8 @@ export default function MobileNav({ open, onClose }) {
           {link.label}
         </a>
       ))}
-      <a href={cvUrl} download={cvDownloadName} className="mobile-link" style={{ fontSize: '1.1rem' }} onClick={onClose}>
-        Download CV
+      <a href={cvUrl} target="_blank" rel="noopener" className="mobile-link" style={{ fontSize: '1.1rem' }} onClick={onClose}>
+        View CV
       </a>
       <a href="#contact" className="mobile-link" style={hireMeStyle} onClick={onClose}>
         Hire Me

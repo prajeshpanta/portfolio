@@ -2,7 +2,7 @@ import Reveal from './Reveal.jsx';
 import ContactForm from './ContactForm.jsx';
 import { Icon, GithubIcon } from './Icons.jsx';
 import { person } from '../data/portfolio.js';
-import { cvUrl, cvDownloadName } from '../data/assets.js';
+import { cvUrl } from '../data/assets.js';
 
 function ContactItem({ href, icon, label, value, external }) {
   const inner = (
@@ -46,11 +46,11 @@ export default function Contact() {
                 <div className="contact-link-icon"><Icon name="file-text" size={17} /></div>
                 <div>
                   <div className="contact-resume-title">Want the full picture?</div>
-                  <div className="contact-resume-sub">Grab my resume — experience, projects & skills in one PDF.</div>
+                  <div className="contact-resume-sub">View my resume — experience, projects & skills in one PDF.</div>
                 </div>
               </div>
-              <a href={cvUrl} download={cvDownloadName} className="btn-outline">
-                <Icon name="download" size={15} /> Download CV
+              <a href={cvUrl} target="_blank" rel="noopener" className="btn-outline">
+                <Icon name="file-text" size={15} /> View CV
               </a>
             </div>
           </Reveal>
