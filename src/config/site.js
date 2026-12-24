@@ -9,10 +9,18 @@ export const EMAILJS_TEMPLATE_ID = 'template_0wcz48v';    // Email Templates →
 
 // ── GitHub (auto-listed "More Projects") ───────────────────────────────────
 export const GITHUB_USERNAME = 'prajeshpanta';
+// public API that serves the contribution calendar (GitHub's own API needs a secret token)
+export const GITHUB_CONTRIBUTIONS_API = 'https://github-contributions-api.jogruber.de/v4';
 // repos already shown as featured cards above, so they're skipped in the auto list
 export const GITHUB_EXCLUDED_REPOS = [
-  'personal-portfolio',
+  'portfolio',
   'Voice_cloning_system_using_Fastspeech2-ECAPA-TDNN',
   'Image-Captioning_in_Nepali-using-CNN-Transformer',
-  'Todo-App-',
+  'GIMaT-Client-Database-Dashboard',
+  'splitwise-wp',
+  'user-review-plugin',
+  'Sales_Prediction',
+  'Car_Price_Prediction',
+  'Iris_Flower_Classification',
+  'Todo-App-', // intentionally hidden
 ];

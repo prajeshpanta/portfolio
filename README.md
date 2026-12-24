@@ -23,6 +23,7 @@ src/
   components/              one file per section / widget
     Loader · Cursor · ScrollProgress · Background · Navbar · MobileNav
     Hero · About · Experience · Projects(ProjectCard, GithubProjects)
+    GithubActivity         contribution calendar, loaded live
     Skills · Education · Contact(ContactForm) · Footer · BackToTop
     Reveal.jsx             scroll-reveal wrapper   Icons.jsx  icon map + brand SVGs
   hooks/                   useTypewriter, useActiveSection
